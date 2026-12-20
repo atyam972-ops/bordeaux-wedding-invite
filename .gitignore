@@ -1,0 +1,3 @@
+# deployment copies and local notes (not part of the website source)
+dist/
+SITE_ID.txt
